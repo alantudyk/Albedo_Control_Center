@@ -12,3 +12,5 @@ https://t.me/geosferum/1477?single
 https://t.me/geosferum/1579?single
 ***
 https://vkvideo.ru/video-210121871_456240749
+
+https://vkvideo.ru/video-182147298_456239181
